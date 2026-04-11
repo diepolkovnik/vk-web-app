@@ -14,19 +14,32 @@
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+      background: url('a7f42fc239bb61604d3f4e2030098cbd.jpg') no-repeat center center fixed;
+      background-size: cover;
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
       padding: 16px;
-      color: #333;
+      color: #fff;
+      position: relative;
+    }
+    
+    body::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(139, 0, 0, 0.7);
+      z-index: -1;
     }
 
     .card {
-      background: #fff;
+      background: rgba(139, 0, 0, 0.85);
       border-radius: 20px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
       padding: 40px 30px;
       max-width: 400px;
       width: 100%;
@@ -34,6 +47,8 @@
       transition: all 0.3s ease;
       position: relative;
       overflow: hidden;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .card::before {
@@ -43,7 +58,7 @@
       left: 0;
       right: 0;
       height: 4px;
-      background: linear-gradient(90deg, #2787f5, #4dabf7, #2787f5);
+      background: linear-gradient(90deg, #ff0000, #ff4d4d, #ff0000);
       background-size: 200% 100%;
       animation: gradient 3s ease infinite;
     }
@@ -70,33 +85,33 @@
       height: 120px;
       border-radius: 50%;
       object-fit: cover;
-      border: 4px solid #2787f5;
+      border: 4px solid #ff0000;
       display: none;
-      box-shadow: 0 4px 15px rgba(39, 135, 245, 0.3);
+      box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
       transition: all 0.3s ease;
     }
 
     .avatar:hover {
-      box-shadow: 0 6px 20px rgba(39, 135, 245, 0.4);
+      box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
     }
 
     .avatar-placeholder {
       width: 120px;
       height: 120px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #e0e8f5 0%, #c2d1e8 100%);
+      background: linear-gradient(135deg, #8b0000 0%, #a52a2a 100%);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 50px;
       margin: 0 auto;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
       transition: all 0.3s ease;
     }
 
     .avatar-placeholder:hover {
       transform: scale(1.05);
-      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
     }
 
     .name {
@@ -116,40 +131,41 @@
 
     .info-list {
       text-align: left;
-      background: #f7f8fa;
+      background: rgba(255, 255, 255, 0.1);
       border-radius: 16px;
       padding: 20px 24px;
       margin-bottom: 24px;
-      box-shadow: inset 0 2px 5px rgba(0,0,0,0.05);
+      box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
       transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .info-list:hover {
-      box-shadow: inset 0 2px 10px rgba(0,0,0,0.08);
+      box-shadow: inset 0 2px 10px rgba(0,0,0,0.3);
     }
 
     .info-item {
       display: flex;
       justify-content: space-between;
       padding: 12px 0;
-      border-bottom: 1px solid #e8ebf0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       font-size: 15px;
       transition: all 0.2s ease;
     }
 
-    .info-item:last-child { 
-      border-bottom: none; 
+    .info-item:last-child {
+      border-bottom: none;
     }
 
     .info-item:hover {
-      background: rgba(39, 135, 245, 0.05);
+      background: rgba(255, 0, 0, 0.2);
       border-radius: 8px;
       padding: 12px 16px;
       margin: -12px -16px;
     }
 
-    .info-label { 
-      color: #818c99; 
+    .info-label {
+      color: #ffd700;
       font-weight: 500;
       display: flex;
       align-items: center;
@@ -157,20 +173,20 @@
 
     .info-label::before {
       content: "•";
-      color: #2787f5;
+      color: #ff0000;
       font-size: 20px;
       margin-right: 8px;
     }
 
-    .info-value { 
-      color: #1a1a1a; 
+    .info-value {
+      color: #fff;
       font-weight: 600;
       text-align: right;
     }
 
     .vk-link {
       display: inline-block;
-      background: linear-gradient(135deg, #2787f5 0%, #1a6fd4 100%);
+      background: linear-gradient(135deg, #ff0000 0%, #b22222 100%);
       color: #fff;
       text-decoration: none;
       padding: 14px 32px;
@@ -178,18 +194,19 @@
       font-size: 16px;
       font-weight: 600;
       transition: all 0.3s ease;
-      box-shadow: 0 4px 15px rgba(39, 135, 245, 0.3);
+      box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
       width: 100%;
       text-align: center;
       margin-top: 10px;
       border: none;
       cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
 
     .vk-link:hover {
-      background: linear-gradient(135deg, #1a6fd4 0%, #0d57b3 100%);
+      background: linear-gradient(135deg, #b22222 0%, #8b0000 100%);
       transform: translateY(-2px);
-      box-shadow: 0 6px 20px rgba(39, 135, 245, 0.4);
+      box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
     }
 
     .vk-link:active {
@@ -197,7 +214,7 @@
     }
 
     .loading {
-      color: #818c99;
+      color: #ffd700;
       font-size: 16px;
       padding: 30px 0;
       display: flex;
@@ -209,8 +226,8 @@
       content: "";
       width: 20px;
       height: 20px;
-      border: 3px solid #e0e8f5;
-      border-top: 3px solid #2787f5;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-top: 3px solid #ff0000;
       border-radius: 50%;
       animation: spin 1s linear infinite;
       margin-right: 10px;
@@ -222,14 +239,15 @@
     }
 
     .error {
-      background: #fdecea;
-      color: #c0392b;
+      background: rgba(255, 0, 0, 0.2);
+      color: #ffd700;
       border-radius: 12px;
       padding: 16px 20px;
       font-size: 15px;
       margin-top: 16px;
-      box-shadow: 0 2px 10px rgba(192, 57, 43, 0.1);
-      border-left: 4px solid #c0392b;
+      box-shadow: 0 2px 10px rgba(255, 0, 0, 0.2);
+      border-left: 4px solid #ff0000;
+      border: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .error::before {
@@ -238,7 +256,7 @@
     }
 
     .dark-theme .card {
-      background: #2d3748;
+      background: rgba(139, 0, 0, 0.85);
       box-shadow: 0 10px 30px rgba(0,0,0,0.3);
     }
 
@@ -247,15 +265,15 @@
     }
 
     .dark-theme .user-id {
-      color: #a0aec0;
+      color: #ffd700;
     }
 
     .dark-theme .info-list {
-      background: #4a5568;
+      background: rgba(255, 255, 255, 0.1);
     }
 
     .dark-theme .info-label {
-      color: #a0aec0;
+      color: #ffd700;
     }
 
     .dark-theme .info-value {
@@ -263,28 +281,28 @@
     }
 
     .dark-theme .vk-link {
-      background: linear-gradient(135deg, #3182ce 0%, #2b6cb0 100%);
-      box-shadow: 0 4px 15px rgba(49, 130, 206, 0.3);
+      background: linear-gradient(135deg, #ff0000 0%, #b22222 100%);
+      box-shadow: 0 4px 15px rgba(255, 0, 0, 0.3);
     }
 
     .dark-theme .vk-link:hover {
-      background: linear-gradient(135deg, #2b6cb0 0%, #28527a 100%);
-      box-shadow: 0 6px 20px rgba(49, 130, 206, 0.4);
+      background: linear-gradient(135deg, #b22222 0%, #8b0000 100%);
+      box-shadow: 0 6px 20px rgba(255, 0, 0, 0.4);
     }
 
     .dark-theme .avatar-placeholder {
-      background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+      background: linear-gradient(135deg, #8b0000 0%, #a52a2a 100%);
     }
 
     .dark-theme .info-item {
-      border-bottom: 1px solid #4a5568;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .theme-toggle {
       position: absolute;
       top: 20px;
       right: 20px;
-      background: #f0f2f5;
+      background: rgba(255, 255, 255, 0.2);
       border: none;
       width: 40px;
       height: 40px;
@@ -293,21 +311,23 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
       transition: all 0.3s ease;
+      color: #ffd700;
     }
 
     .theme-toggle:hover {
-      background: #e0e8f5;
+      background: rgba(255, 0, 0, 0.3);
       transform: rotate(15deg);
     }
 
     .dark-theme .theme-toggle {
-      background: #4a5568;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ff0000;
     }
 
     .dark-theme .theme-toggle:hover {
-      background: #2d3748;
+      background: rgba(255, 0, 0, 0.3);
       transform: rotate(-15deg);
     }
 
